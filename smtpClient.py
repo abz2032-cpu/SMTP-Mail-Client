@@ -18,6 +18,7 @@ def smtp_client(port=1025, mailserver='127.0.0.1'):
     print(recv) #You can use these print statement to validate return codes from the server.
     if recv[:3] != '220':
         print('220 reply not received from server.')
+        pass
 
     # Send HELO command and print server response.
     heloCommand = 'HELO Alice\r\n'
@@ -26,6 +27,7 @@ def smtp_client(port=1025, mailserver='127.0.0.1'):
     print(recv1) 
     if recv1[:3] != '250':
         print('250 reply not received from server.')
+        pass
 
     # Send MAIL FROM command and handle server response.
     # Fill in start
@@ -34,6 +36,7 @@ def smtp_client(port=1025, mailserver='127.0.0.1'):
     print(recv2)
     if recv2[:3] != '250':
         print('250 reply not received from server.') 
+        pass
     # Fill in end
 
     # Send RCPT TO command and handle server response.
@@ -43,6 +46,7 @@ def smtp_client(port=1025, mailserver='127.0.0.1'):
     print(recv3)
     if recv3[:3] != '250':
         print('250 reply not received from server.')
+        pass
     # Fill in end
 
     # Send DATA command and handle server response.
@@ -52,6 +56,7 @@ def smtp_client(port=1025, mailserver='127.0.0.1'):
     print(recv4)
     if recv4[:3] != '354':
         print('354 reply not received from server.')
+        pass
     # Fill in end
 
     # Send message data.
@@ -66,6 +71,7 @@ def smtp_client(port=1025, mailserver='127.0.0.1'):
     print(recv5)
     if recv5[:3] != '250':
         print('250 reply not received from server.')
+        pass
     # Fill in end
 
     # Send QUIT command and handle server response.
